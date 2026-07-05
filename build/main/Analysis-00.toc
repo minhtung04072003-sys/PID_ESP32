@@ -5,6 +5,9 @@
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy\\_pyinstaller',
    0),
   ('C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygame\\__pyinstaller',
+   0),
+  ('C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks',
    -1000),
   ('C:\\Users\\Minh '
@@ -743,21 +746,21 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\__init__.py',
    'PYMODULE'),
-  ('_colorize',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
-   'PYMODULE'),
   ('_py_abc',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
    'PYMODULE'),
   ('tracemalloc',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
    'PYMODULE'),
-  ('stringprep',
+  ('_colorize',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
    'PYMODULE'),
   ('pyqtgraph.exporters',
    'C:\\Users\\Minh '
@@ -5504,14 +5507,6 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\bin\\libEGL.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libEGL.dll',
-   'BINARY'),
   ('PyQt5\\Qt5\\bin\\opengl32sw.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\opengl32sw.dll',
@@ -5520,81 +5515,89 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libGLESv2.dll',
    'BINARY'),
+  ('PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\libEGL.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libEGL.dll',
+   'BINARY'),
   ('scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll',
-   'BINARY'),
-  ('numpy.libs\\libscipy_openblas64_-4bb64bb73b19ae7523581172b5c4a821.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4bb64bb73b19ae7523581172b5c4a821.dll',
    'BINARY'),
   ('numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
+  ('numpy.libs\\libscipy_openblas64_-4bb64bb73b19ae7523581172b5c4a821.dll',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4bb64bb73b19ae7523581172b5c4a821.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\plugins\\imageformats\\qwbmp.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwbmp.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
    'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
   ('PyQt5\\Qt5\\plugins\\imageformats\\qicns.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qicns.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\plugins\\styles\\qwindowsvistastyle.dll',
    'C:\\Users\\Minh '
@@ -6172,45 +6175,45 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140.dll',
    'BINARY'),
-  ('api-ms-win-crt-filesystem-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-filesystem-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-crt-environment-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-environment-l1-1-0.dll',
-   'BINARY'),
   ('api-ms-win-crt-locale-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-crt-locale-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-crt-conio-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-conio-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-math-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-crt-math-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-crt-stdio-l1-1-0.dll',
+  ('api-ms-win-crt-process-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'Toolkit\\api-ms-win-crt-process-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-time-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-crt-time-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-crt-process-l1-1-0.dll',
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-process-l1-1-0.dll',
+   'Toolkit\\api-ms-win-crt-stdio-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-crt-heap-l1-1-0.dll',
+  ('api-ms-win-crt-environment-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-crt-heap-l1-1-0.dll',
+   'Toolkit\\api-ms-win-crt-environment-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-convert-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-crt-heap-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-runtime-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
@@ -6252,25 +6255,25 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Core.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5DBus.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5DBus.dll',
-   'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Svg.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Svg.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5Network.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Network.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5WebSockets.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5WebSockets.dll',
    'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5Network.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Network.dll',
+   'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Quick.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Quick.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5DBus.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5DBus.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Widgets.dll',
    'C:\\Users\\Minh '
@@ -6288,13 +6291,13 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libssl-3.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5Test.dll',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Test.dll',
-   'BINARY'),
   ('python3.dll',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\python3.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5Test.dll',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Test.dll',
    'BINARY'),
   ('ucrtbase.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
@@ -6312,535 +6315,455 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Qml.dll',
    'BINARY'),
-  ('api-ms-win-core-libraryloader-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-libraryloader-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-handle-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-handle-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-debug-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-debug-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-file-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-file-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-sysinfo-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-sysinfo-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-processthreads-l1-1-1.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-processthreads-l1-1-1.dll',
-   'BINARY'),
-  ('api-ms-win-core-heap-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-heap-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-file-l2-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-file-l2-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-localization-l1-2-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-localization-l1-2-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-util-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-util-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-file-l1-2-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-file-l1-2-0.dll',
-   'BINARY'),
   ('api-ms-win-core-namedpipe-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-core-namedpipe-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-datetime-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-datetime-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-synch-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-synch-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-interlocked-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-interlocked-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-processenvironment-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-processenvironment-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-synch-l1-2-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-core-synch-l1-2-0.dll',
    'BINARY'),
-  ('api-ms-win-core-profile-l1-1-0.dll',
+  ('api-ms-win-core-synch-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-profile-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-rtlsupport-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-memory-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-memory-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-processthreads-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-processthreads-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-console-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-console-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-timezone-l1-1-0.dll',
-   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
-   'Toolkit\\api-ms-win-core-timezone-l1-1-0.dll',
+   'Toolkit\\api-ms-win-core-synch-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-string-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-core-string-l1-1-0.dll',
    'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
   ('api-ms-win-core-errorhandling-l1-1-0.dll',
    'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
    'Toolkit\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance '
+   'Toolkit\\api-ms-win-core-profile-l1-1-0.dll',
    'BINARY')],
  [],
  [],
- [('PyQt5\\uic\\widget-plugins\\qtquickwidgets.py',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtquickwidgets.py',
-   'DATA'),
-  ('PyQt5\\uic\\widget-plugins\\qscintilla.py',
+ [('PyQt5\\uic\\widget-plugins\\qscintilla.py',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qscintilla.py',
-   'DATA'),
-  ('PyQt5\\uic\\widget-plugins\\qtwebenginewidgets.py',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtwebenginewidgets.py',
-   'DATA'),
-  ('PyQt5\\uic\\widget-plugins\\qtwebkit.py',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtwebkit.py',
    'DATA'),
   ('PyQt5\\uic\\widget-plugins\\qtcharts.py',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtcharts.py',
    'DATA'),
-  ('PyQt5\\uic\\widget-plugins\\qaxcontainer.py',
+  ('PyQt5\\uic\\widget-plugins\\qtwebkit.py',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qaxcontainer.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtwebkit.py',
    'DATA'),
   ('PyQt5\\uic\\widget-plugins\\qtprintsupport.py',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtprintsupport.py',
    'DATA'),
+  ('PyQt5\\uic\\widget-plugins\\qaxcontainer.py',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qaxcontainer.py',
+   'DATA'),
+  ('PyQt5\\uic\\widget-plugins\\qtwebenginewidgets.py',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtwebenginewidgets.py',
+   'DATA'),
+  ('PyQt5\\uic\\widget-plugins\\qtquickwidgets.py',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\uic\\widget-plugins\\qtquickwidgets.py',
+   'DATA'),
   ('dateutil\\zoneinfo\\dateutil-zoneinfo.tar.gz',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\dateutil\\zoneinfo\\dateutil-zoneinfo.tar.gz',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\cmex10.afm',
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-BoldOblique.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmex10.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pcrb8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrb8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\topobathy.npz',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\topobathy.npz',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\ptmri8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmri8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pbkd8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkd8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\embedding_in_wx3.xrc',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\embedding_in_wx3.xrc',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\home.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\matplotlib.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\forward.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\filesave.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\home_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Bold.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Bold.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\ZapfDingbats.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\ZapfDingbats.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Bold.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Bold.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-pastel.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-pastel.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\axes_grid\\bivariate_normal.npy',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\axes_grid\\bivariate_normal.npy',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-ticks.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-ticks.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pcrbo8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrbo8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\petroff10.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\petroff10.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\cmr10.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmr10.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Symbol.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Symbol.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pcrro8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrro8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\membrane.dat',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\membrane.dat',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmmi10.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmmi10.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\cmtt10.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmtt10.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pncr8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\matplotlib.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\help.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pbkdi8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkdi8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pagd8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagd8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\qt4_editor_options.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\_mpl-gallery-nogrid.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_mpl-gallery-nogrid.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\subplots-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-muted.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-muted.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\grayscale.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\grayscale.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmsy10.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmsy10.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\jacksboro_fault_dem.npz',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\jacksboro_fault_dem.npz',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\tableau-colorblind10.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\tableau-colorblind10.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\grace_hopper.jpg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\grace_hopper.jpg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\plot_directive\\plot_directive.css',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\plot_directive\\plot_directive.css',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBol.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBol.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Oblique.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Oblique.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvr8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\back-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerifDisplay.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerifDisplay.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\move.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pplb8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplb8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralItalic.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralItalic.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\subplots.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pagdo8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagdo8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pncri8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncri8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\filesave.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\zoom_to_rect.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-poster.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-poster.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\hand.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\hand.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-BoldItalic.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-BoldItalic.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\filesave.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\qt4_editor_options.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\dark_background.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\dark_background.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\filesave-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\logo2.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\logo2.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-BoldOblique.afm',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\afm\\pzcmi8a.afm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pzcmi8a.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pbkli8a.afm',
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkli8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-talk.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-talk.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Italic.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Italic.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymReg.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymReg.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymBol.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymBol.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pplri8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplri8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvb8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvb8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\kpsewhich.lua',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\kpsewhich.lua',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Roman.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Roman.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_DEJAVU',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_DEJAVU',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\zoom_to_rect.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvlo8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvlo8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\forward-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\help.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Bold.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Bold.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\data_x_x2_x3.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\data_x_x2_x3.csv',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Oblique.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Oblique.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8.mplstyle',
    'DATA'),
   ('matplotlib\\mpl-data\\images\\home.png',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home.png',
    'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\README.txt',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pbkd8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\README.txt',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkd8a.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\cmmi10.afm',
+  ('matplotlib\\mpl-data\\kpsewhich.lua',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmmi10.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\kpsewhich.lua',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvro8an.afm',
+  ('matplotlib\\mpl-data\\images\\zoom_to_rect.png',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvro8an.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\ptmbi8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmbi8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.png',
    'DATA'),
   ('matplotlib\\mpl-data\\images\\matplotlib.pdf',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib.pdf',
    'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-darkgrid.mplstyle',
+  ('matplotlib\\mpl-data\\images\\matplotlib.svg',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-darkgrid.mplstyle',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib.svg',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pplbi8a.afm',
+  ('matplotlib\\mpl-data\\images\\qt4_editor_options.png',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplbi8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\back-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\Minduka_Present_Blue_Pack.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\Minduka_Present_Blue_Pack.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Italic.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Italic.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymBol.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymBol.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvr8an.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvr8an.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\home-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-BoldOblique.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-BoldOblique.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\putr8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putr8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pplri8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplri8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmb10.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmb10.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pplr8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplr8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\psyr.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\psyr.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerifDisplay.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerifDisplay.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\filesave.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\goog.npz',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\goog.npz',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneral.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneral.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\filesave-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmr10.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmr10.ttf',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono.ttf',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmss10.ttf',
+  ('matplotlib\\mpl-data\\stylelib\\tableau-colorblind10.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmss10.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\tableau-colorblind10.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\_mpl-gallery.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_mpl-gallery.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Bold.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Bold.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-white.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-white.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\petroff10.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\petroff10.mplstyle',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\afm\\pbkl8a.afm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkl8a.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymBol.ttf',
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Bold.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymBol.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Bold.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\bmh.mplstyle',
+  ('matplotlib\\mpl-data\\fonts\\afm\\cmex10.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\bmh.mplstyle',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmex10.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBol.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBol.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\filesave_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\help_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\ZapfDingbats.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\ZapfDingbats.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\move.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFiveSymReg.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFiveSymReg.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\jacksboro_fault_dem.npz',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\jacksboro_fault_dem.npz',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvb8an.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvb8an.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\hand.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\hand.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\help-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\qt4_editor_options.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-BoldOblique.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-BoldOblique.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-BoldOblique.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-BoldOblique.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\ptmb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\logo2.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\logo2.png',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\ttf\\cmtt10.ttf',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmtt10.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pncbi8a.afm',
+  ('matplotlib\\mpl-data\\fonts\\afm\\putbi8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncbi8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putbi8a.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pzdr.afm',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Bold.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pzdr.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Bold.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFiveSymReg.ttf',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Bold.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFiveSymReg.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Bold.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\back.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\ptmri8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmri8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Roman.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Roman.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-bright.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-bright.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\Stocks.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\Stocks.csv',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Italic.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Italic.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\fast.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\fast.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-poster.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-poster.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pcrbo8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrbo8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmex10.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmex10.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvr8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvr8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymReg.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymReg.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\topobathy.npz',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\topobathy.npz',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Oblique.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Oblique.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pbkdi8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkdi8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvbo8an.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvbo8an.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\help.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\filesave.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\matplotlib.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\move_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\move.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.svg',
    'DATA'),
   ('matplotlib\\mpl-data\\images\\subplots.png',
    'C:\\Users\\Minh '
@@ -6850,613 +6773,694 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots.svg',
    'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\_mpl-gallery.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_mpl-gallery.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\matplotlibrc',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\matplotlibrc',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\goog.npz',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\goog.npz',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\ptmr8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\forward.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\help.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Oblique.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Oblique.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\back.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\cmsy10.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmsy10.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\filesave_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-notebook.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-notebook.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Bold.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Bold.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmex10.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmex10.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\psyr.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\psyr.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\msft.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\msft.csv',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUni.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUni.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\putri8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putri8a.afm',
-   'DATA'),
   ('matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_STIX',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_STIX',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\home.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pagk8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagk8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvbo8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvbo8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBol.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBol.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\s1045.ima.gz',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\s1045.ima.gz',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\subplots_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-deep.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-deep.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\qt4_editor_options_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-BoldOblique.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-BoldOblique.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\back_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-bright.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-bright.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\help_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymReg.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymReg.ttf',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\afm\\phvl8a.afm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvl8a.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\readme.txt',
+  ('matplotlib\\mpl-data\\fonts\\afm\\cmsy10.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\readme.txt',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmsy10.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\putr8a.afm',
+  ('matplotlib\\mpl-data\\fonts\\afm\\ptmbi8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymBol.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymBol.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-BoldOblique.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-BoldOblique.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\forward.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\zoom_to_rect-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymReg.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizFourSymReg.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\eeg.dat',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\eeg.dat',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\Solarize_Light2.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\Solarize_Light2.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmr10.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmr10.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\hand.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\hand.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\qt4_editor_options.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pcrr8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\move_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Oblique.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Oblique.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-white.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-white.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\putb8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putb8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-paper.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-paper.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvb8an.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvb8an.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\Stocks.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\Stocks.csv',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\back.pdf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.pdf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneral.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneral.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\putbi8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putbi8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\forward_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\move-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBolIta.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBolIta.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-whitegrid.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-whitegrid.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\classic.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\classic.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Bold.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-Bold.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\zoom_to_rect_large.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect_large.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-BoldItalic.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-BoldItalic.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\ggplot.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\ggplot.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\help-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help-symbolic.svg',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pplr8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplr8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansDisplay.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansDisplay.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymReg.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymReg.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBolIta.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBolIta.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Italic.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Italic.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\move.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.png',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pagko8a.afm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagko8a.afm',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-colorblind.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-colorblind.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\_classic_test_patch.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_classic_test_patch.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8.mplstyle',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8.mplstyle',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniIta.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniIta.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Bold.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Bold.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-BoldOblique.ttf',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-BoldOblique.ttf',
-   'DATA'),
-  ('matplotlib\\mpl-data\\images\\home-symbolic.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home-symbolic.svg',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmbi8a.afm',
    'DATA'),
   ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans.ttf',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymBol.ttf',
+  ('matplotlib\\mpl-data\\images\\subplots.pdf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymBol.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots.pdf',
    'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\fast.mplstyle',
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-paper.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\fast.mplstyle',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-paper.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvr8an.afm',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBolIta.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvr8an.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralBolIta.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\ptmb8a.afm',
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvro8an.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmb8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvro8an.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\images\\back.png',
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-muted.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-muted.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\sample_data\\Minduka_Present_Blue_Pack.png',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymReg.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\Minduka_Present_Blue_Pack.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymReg.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\cmb10.ttf',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniIta.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmb10.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniIta.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvbo8an.afm',
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Oblique.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvbo8an.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier-Oblique.afm',
    'DATA'),
-  ('matplotlib\\mpl-data\\images\\move.pdf',
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-notebook.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.pdf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-notebook.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-BoldOblique.ttf',
+  ('matplotlib\\mpl-data\\stylelib\\dark_background.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-BoldOblique.ttf',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\dark_background.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\images\\matplotlib_large.png',
+  ('matplotlib\\mpl-data\\stylelib\\bmh.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib_large.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\bmh.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\pncb8a.afm',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralItalic.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncb8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXGeneralItalic.ttf',
    'DATA'),
-  ('matplotlib\\mpl-data\\fonts\\afm\\phvro8a.afm',
+  ('matplotlib\\mpl-data\\stylelib\\grayscale.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvro8a.afm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\grayscale.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark-palette.mplstyle',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Oblique.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark-palette.mplstyle',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSans-Oblique.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBol.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBol.ttf',
    'DATA'),
   ('matplotlib\\mpl-data\\images\\hand.png',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\hand.png',
    'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\ggplot.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\ggplot.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\home_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-whitegrid.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-whitegrid.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymBol.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizOneSymBol.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pncbi8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncbi8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\_mpl-gallery-nogrid.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_mpl-gallery-nogrid.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\README.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\README.txt',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-darkgrid.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-darkgrid.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\Solarize_Light2.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\Solarize_Light2.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansDisplay.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansDisplay.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-pastel.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-pastel.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\back_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvro8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvro8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvlo8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvlo8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\zoom_to_rect_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmss10.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmss10.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymReg.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymReg.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymReg.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymReg.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\membrane.dat',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\membrane.dat',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\forward_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Courier.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\matplotlibrc',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\matplotlibrc',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\help.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\putri8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putri8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBolIta.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUniBolIta.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Symbol.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Symbol.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pplb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\forward.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\cmr10.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmr10.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pzdr.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pzdr.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\cmmi10.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmmi10.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-talk.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-talk.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\s1045.ima.gz',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\s1045.ima.gz',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pcrro8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrro8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\forward.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\zoom_to_rect.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.svg',
+   'DATA'),
   ('matplotlib\\mpl-data\\stylelib\\fivethirtyeight.mplstyle',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\fivethirtyeight.mplstyle',
    'DATA'),
-  ('matplotlib\\mpl-data\\images\\zoom_to_rect.png',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pncr8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncr8a.afm',
    'DATA'),
-  ('pyqtgraph\\icons\\auto.png',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pplbi8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\auto.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pplbi8a.afm',
    'DATA'),
-  ('pyqtgraph\\icons\\icons.svg',
+  ('matplotlib\\mpl-data\\images\\hand.svg',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\icons.svg',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\hand.svg',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L18.csv',
+  ('matplotlib\\mpl-data\\images\\move-symbolic.svg',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L18.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move-symbolic.svg',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L19.csv',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_DEJAVU',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L19.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\LICENSE_DEJAVU',
    'DATA'),
-  ('pyqtgraph\\icons\\lock.png',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmmi10.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\lock.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmmi10.ttf',
    'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_512px@2x.png',
+  ('matplotlib\\mpl-data\\images\\home.pdf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_512px@2x.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home.pdf',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D4.csv',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pagd8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D4.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagd8a.afm',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L14.csv',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymBol.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L14.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizTwoSymBol.ttf',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C5s.csv',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pbkli8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C5s.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pbkli8a.afm',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L5.csv',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymBol.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L5.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXSizThreeSymBol.ttf',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\turbo.csv',
+  ('matplotlib\\mpl-data\\sample_data\\eeg.dat',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\turbo.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\eeg.dat',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBL2.csv',
+  ('matplotlib\\mpl-data\\fonts\\afm\\pagdo8a.afm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBL2.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagdo8a.afm',
    'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_512px.png',
+  ('matplotlib\\mpl-data\\images\\qt4_editor_options.svg',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_512px.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options.svg',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C6s.csv',
+  ('matplotlib\\mpl-data\\images\\back.pdf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C6s.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.pdf',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C3.csv',
+  ('matplotlib\\mpl-data\\sample_data\\data_x_x2_x3.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C3.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\data_x_x2_x3.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D8.csv',
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark-palette.mplstyle',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D8.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-dark-palette.mplstyle',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L16.csv',
+  ('matplotlib\\mpl-data\\fonts\\ttf\\cmsy10.ttf',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L16.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\cmsy10.ttf',
    'DATA'),
-  ('pyqtgraph\\Qt\\QtGui\\__init__.pyi',
+  ('matplotlib\\mpl-data\\images\\subplots_large.png',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtGui\\__init__.pyi',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\embedding_in_wx3.xrc',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\embedding_in_wx3.xrc',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Bold.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Helvetica-Bold.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pcrr8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrr8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pagk8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagk8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\classic.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\classic.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-BoldItalic.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-BoldItalic.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\phvbo8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\phvbo8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\filesave.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\filesave.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\subplots-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\subplots-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-BoldItalic.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSerif-BoldItalic.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\home.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\home.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Oblique.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\DejaVuSansMono-Oblique.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\back.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\back.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\zoom_to_rect.pdf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect.pdf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUni.ttf',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\ttf\\STIXNonUni.ttf',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\forward-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\move.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\move.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-ticks.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-ticks.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pcrb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pcrb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\help.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\help.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\axes_grid\\bivariate_normal.npy',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\axes_grid\\bivariate_normal.npy',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\qt4_editor_options_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\qt4_editor_options_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\msft.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\msft.csv',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\ptmr8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\ptmr8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\readme.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\readme.txt',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\cmtt10.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\cmtt10.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pagko8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pagko8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\sample_data\\grace_hopper.jpg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\grace_hopper.jpg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\matplotlib_large.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\matplotlib_large.png',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\_classic_test_patch.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\_classic_test_patch.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\forward.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\forward.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-deep.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-deep.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-colorblind.mplstyle',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\stylelib\\seaborn-v0_8-colorblind.mplstyle',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pncri8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncri8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\images\\zoom_to_rect-symbolic.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\images\\zoom_to_rect-symbolic.svg',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\pncb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\pncb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Bold.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\Times-Bold.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\fonts\\afm\\putb8a.afm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\afm\\putb8a.afm',
+   'DATA'),
+  ('matplotlib\\mpl-data\\plot_directive\\plot_directive.css',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\matplotlib\\mpl-data\\plot_directive\\plot_directive.css',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\inferno.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\inferno.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\PAL-relaxed.hex',
+  ('pyqtgraph\\colors\\maps\\CET-CBTL1.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\PAL-relaxed.hex',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTL1.csv',
    'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_128px.png',
+  ('pyqtgraph\\colors\\maps\\CET-L17.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_128px.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L17.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D7.csv',
+  ('pyqtgraph\\colors\\maps\\CET-CBTL2.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D7.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTL2.csv',
    'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_128px@2x.png',
+  ('pyqtgraph\\colors\\maps\\CET-C6s.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_128px@2x.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C6s.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\magma.csv',
+  ('pyqtgraph\\icons\\lock.png',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\magma.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L12.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L12.csv',
-   'DATA'),
-  ('pyqtgraph\\icons\\invisibleEye.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\invisibleEye.svg',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C4.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C4.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D1.csv',
-   'DATA'),
-  ('pyqtgraph\\icons\\default.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\default.png',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-R2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R2.csv',
-   'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee.svg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee.svg',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C7.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C7.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C4s.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C4s.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C2s.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C2s.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-R1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBTD1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTD1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBC2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBC2.csv',
-   'DATA'),
-  ('pyqtgraph\\Qt\\QtWidgets\\__init__.pyi',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtWidgets\\__init__.pyi',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D9.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D9.csv',
-   'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_192px.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_192px.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\lock.png',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\viridis.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\viridis.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D6.csv',
+  ('pyqtgraph\\colors\\maps\\CET-C4.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D6.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C4.csv',
    'DATA'),
-  ('pyqtgraph\\icons\\ctrl.png',
+  ('pyqtgraph\\colors\\maps\\CET-C5.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\ctrl.png',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C5.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBTC2.csv',
+  ('pyqtgraph\\colors\\maps\\CET-C1s.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTC2.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C1s.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L8.csv',
+  ('pyqtgraph\\colors\\maps\\CET-CBC2.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L8.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBC2.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D11.csv',
+  ('pyqtgraph\\colors\\maps\\CET-L11.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D11.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L11.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L6.csv',
+  ('pyqtgraph\\colors\\maps\\CET-CBL1.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L6.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBL1.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C1.csv',
+  ('pyqtgraph\\colors\\maps\\CET-L10.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C1.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L10.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\turbo.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\turbo.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C2s.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C2s.csv',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\CET-C6.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C6.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C2.csv',
+  ('pyqtgraph\\colors\\maps\\CET-D10.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C2.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D10.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\ctrl.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\ctrl.png',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_512px.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_512px.png',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\CET-D13.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D13.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBD1.csv',
+  ('pyqtgraph\\colors\\maps\\CET-C5s.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBD1.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C5s.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L1.csv',
+  ('pyqtgraph\\colors\\maps\\CET-L9.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L1.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L9.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\plasma.csv',
+  ('pyqtgraph\\colors\\maps\\CC-BY license - applies to CET color map data.txt',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\plasma.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CC-BY '
+   'license - applies to CET color map data.txt',
+   'DATA'),
+  ('pyqtgraph\\Qt\\QtGui\\__init__.pyi',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtGui\\__init__.pyi',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L16.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L16.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D9.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D9.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBTC1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTC1.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L14.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L14.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L13.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L13.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\PAL-relaxed_bright.hex',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\PAL-relaxed_bright.hex',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-I2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-I2.csv',
+   'DATA'),
+  ('pyqtgraph\\Qt\\QtCore\\__init__.pyi',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtCore\\__init__.pyi',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-R3.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R3.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_128px@2x.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_128px@2x.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D11.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D11.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L2.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D2.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C4s.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C4s.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-R1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R1.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\auto.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\auto.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C7s.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C7s.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\icons.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\icons.svg',
+   'DATA'),
+  ('pyqtgraph\\icons\\invisibleEye.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\invisibleEye.svg',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\magma.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\magma.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBC1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBC1.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L8.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L8.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_256px@2x.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_256px@2x.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D6.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D6.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBL2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBL2.csv',
+   'DATA'),
+  ('pyqtgraph\\Qt\\QtWidgets\\__init__.pyi',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtWidgets\\__init__.pyi',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C3s.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C3s.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L4.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L4.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_512px@2x.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_512px@2x.png',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\CC0 legal code - applies to virids, magma, '
    'plasma, inferno and cividis.txt',
@@ -7464,134 +7468,13 @@
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CC0 '
    'legal code - applies to virids, magma, plasma, inferno and cividis.txt',
    'DATA'),
-  ('pyqtgraph\\Qt\\__init__.pyi',
+  ('pyqtgraph\\colors\\maps\\CET-R2.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\__init__.pyi',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C1s.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C1s.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D12.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D12.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBL1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBL1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L2.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBC1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBC1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L10.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L10.csv',
-   'DATA'),
-  ('pyqtgraph\\Qt\\QtTest.pyi',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtTest.pyi',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-I1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-I1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D1A.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D1A.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L17.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L17.csv',
-   'DATA'),
-  ('pyqtgraph\\Qt\\QtSvg.pyi',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtSvg.pyi',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D3.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D3.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L9.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L9.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L7.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L7.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L3.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L3.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-R3.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R3.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBTC1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTC1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C7s.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C7s.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D2.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\PAL-relaxed_bright.hex',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\PAL-relaxed_bright.hex',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L13.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L13.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CC-BY license - applies to CET color map data.txt',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CC-BY '
-   'license - applies to CET color map data.txt',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBTL1.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTL1.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-I2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-I2.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R2.csv',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\CET-L15.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L15.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-R4.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R4.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-CBTL2.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTL2.csv',
-   'DATA'),
-  ('pyqtgraph\\Qt\\QtCore\\__init__.pyi',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtCore\\__init__.pyi',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-D10.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D10.csv',
-   'DATA'),
-  ('pyqtgraph\\icons\\peegee\\peegee_256px@2x.png',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_256px@2x.png',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C3s.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C3s.csv',
    'DATA'),
   ('pyqtgraph\\icons\\peegee\\peegee_256px.png',
    'C:\\Users\\Minh '
@@ -7601,289 +7484,313 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-I3.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L4.csv',
+  ('pyqtgraph\\Qt\\QtTest.pyi',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L4.csv',
-   'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-L11.csv',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L11.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtTest.pyi',
    'DATA'),
   ('pyqtgraph\\colors\\maps\\cividis.csv',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\cividis.csv',
    'DATA'),
-  ('pyqtgraph\\colors\\maps\\CET-C5.csv',
+  ('pyqtgraph\\colors\\maps\\CET-L5.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C5.csv',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L5.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_it.qm',
+  ('pyqtgraph\\colors\\maps\\CET-D1A.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_it.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D1A.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ru.qm',
+  ('pyqtgraph\\colors\\maps\\plasma.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ru.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\plasma.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_sk.qm',
+  ('pyqtgraph\\Qt\\QtSvg.pyi',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_sk.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\QtSvg.pyi',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_uk.qm',
+  ('pyqtgraph\\colors\\maps\\CET-L1.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_uk.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L1.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_de.qm',
+  ('pyqtgraph\\colors\\maps\\CET-D3.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_de.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D3.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ar.qm',
+  ('pyqtgraph\\colors\\maps\\CET-D4.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ar.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D4.csv',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_en.qm',
+  ('pyqtgraph\\colors\\maps\\CET-D7.csv',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_en.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D7.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L18.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L18.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBTC2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTC2.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L19.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L19.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\PAL-relaxed.hex',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\PAL-relaxed.hex',
+   'DATA'),
+  ('pyqtgraph\\icons\\default.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\default.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L7.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L7.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-R4.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-R4.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee.svg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee.svg',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBTD1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBTD1.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D8.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D8.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L6.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L6.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C7.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C7.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C1.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D1.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_192px.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_192px.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-D12.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-D12.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L3.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L3.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-I1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-I1.csv',
+   'DATA'),
+  ('pyqtgraph\\Qt\\__init__.pyi',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\Qt\\__init__.pyi',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-L12.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-L12.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C2.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C2.csv',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-CBD1.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-CBD1.csv',
+   'DATA'),
+  ('pyqtgraph\\icons\\peegee\\peegee_128px.png',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\icons\\peegee\\peegee_128px.png',
+   'DATA'),
+  ('pyqtgraph\\colors\\maps\\CET-C3.csv',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyqtgraph\\colors\\maps\\CET-C3.csv',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_gd.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_gd.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_fr.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_fr.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_lv.qm',
+  ('PyQt5\\Qt5\\translations\\qt_lv.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_lv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ca.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ca.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_sk.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_he.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_he.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_fi.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fi.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ja.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ja.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lv.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_bg.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_bg.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_cs.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_cs.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sv.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_pl.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_pl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_it.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_it.qm',
-   'DATA'),
   ('PyQt5\\Qt5\\translations\\qtbase_he.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_he.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_de.qm',
+  ('PyQt5\\Qt5\\translations\\qt_ar.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_de.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_en.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_en.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ca.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ca.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_fi.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fi.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_bg.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_bg.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_de.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_de.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_uk.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_uk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_sl.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_pl.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ru.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ru.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_hu.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_hu.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sl.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_es.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_es.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_uk.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_uk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sk.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ko.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ko.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_zh_TW.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_zh_TW.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ar.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ar.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ar.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ar.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_bg.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_bg.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_fr.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ja.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ja.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ar.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_tr.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_tr.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_cs.qm',
+  ('PyQt5\\Qt5\\translations\\qt_it.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_cs.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ja.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ja.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_it.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_fr.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fr.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_gd.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_bg.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gd.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_cs.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_fi.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_fr.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fr.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_cs.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_cs.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_es.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_hu.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_es.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_hu.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_hu.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_ja.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_hu.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ja.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_da.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_sk.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_da.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_lt.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lt.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_da.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_da.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_lv.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_tr.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_tr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_da.qm',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_da.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_sk.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_ko.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ko.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_es.qm',
+  ('PyQt5\\Qt5\\translations\\qt_he.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_es.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_he.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_hu.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_hu.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_en.qm',
+  ('PyQt5\\Qt5\\translations\\qt_ko.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_en.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ko.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_pt.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_ja.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pt.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ja.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ru.qm',
+  ('PyQt5\\Qt5\\translations\\qt_ca.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ru.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_de.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_sk.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_pl.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_pl.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_gl.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_gl.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_ru.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ru.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ca.qm',
+  ('PyQt5\\Qt5\\translations\\qt_ja.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ca.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ja.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
+  ('PyQt5\\Qt5\\translations\\qt_es.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_es.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_tr.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_en.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ar.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_es.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_hu.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_en.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_sk.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_bg.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_uk.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_lt.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lt.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_fa.qm',
    'C:\\Users\\Minh '
@@ -7893,144 +7800,252 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_it.qm',
    'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_ru.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_gd.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_cs.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_da.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_da.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_en.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_en.qm',
+   'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_gl.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gl.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+  ('PyQt5\\Qt5\\translations\\qt_de.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_de.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_da.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_de.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_de.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_gd.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_es.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_gd.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_es.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+  ('PyQt5\\Qt5\\translations\\qt_pt.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pt.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qt_ru.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ru.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\RECORD',
+  ('PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\RECORD',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qt_help_sl.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sl.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+  ('PyQt5\\Qt5\\translations\\qt_uk.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_uk.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\ma\\LICENSE',
+  ('PyQt5\\Qt5\\translations\\qtbase_ca.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ca.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\METADATA',
+  ('PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\METADATA',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\DELVEWHEEL',
+  ('PyQt5\\Qt5\\translations\\qt_fi.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\DELVEWHEEL',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fi.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+  ('PyQt5\\Qt5\\translations\\qt_sv.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sv.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+  ('PyQt5\\Qt5\\translations\\qtbase_zh_TW.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_zh_TW.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qt_help_ar.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ar.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qtbase_da.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_da.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\LICENSE.txt',
+  ('PyQt5\\Qt5\\translations\\qtbase_lv.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\LICENSE.txt',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_lv.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qtbase_uk.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_uk.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qtbase_it.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_it.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+  ('PyQt5\\Qt5\\translations\\qt_sl.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sl.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+  ('PyQt5\\Qt5\\translations\\qt_pl.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pl.qm',
    'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+  ('PyQt5\\Qt5\\translations\\qt_help_ca.qm',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
-   'DATA'),
-  ('numpy-2.4.3.dist-info\\WHEEL',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\WHEEL',
-   'DATA'),
-  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
-   'DATA'),
-  ('numpy-2.4.3.dist-info\\entry_points.txt',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\entry_points.txt',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ca.qm',
    'DATA'),
   ('numpy-2.4.3.dist-info\\INSTALLER',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\INSTALLER',
    'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\LICENSE.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'DATA'),
   ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\entry_points.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\entry_points.txt',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
    'DATA'),
   ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\LICENSE.md',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\LICENSE.md',
    'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\RECORD',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\RECORD',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\METADATA',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\METADATA',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\WHEEL',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\WHEEL',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'DATA'),
+  ('numpy-2.4.3.dist-info\\DELVEWHEEL',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy-2.4.3.dist-info\\DELVEWHEEL',
+   'DATA'),
   ('base_library.zip',
    'E:\\01_Active_Projects\\Private_Projects\\PID\\build\\main\\base_library.zip',
    'DATA')],
- [('locale',
+ [('collections',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
    'PYMODULE'),
-  ('traceback',
+  ('operator',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
+   'PYMODULE'),
+  ('genericpath',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
+   'PYMODULE'),
+  ('sre_parse',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
+   'PYMODULE'),
+  ('_weakrefset',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
+   'PYMODULE'),
+  ('abc',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
    'PYMODULE'),
   ('codecs',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
    'PYMODULE'),
-  ('collections',
+  ('reprlib',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
-   'PYMODULE'),
-  ('genericpath',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
    'PYMODULE'),
   ('re._parser',
    'C:\\Users\\Minh '
@@ -8052,89 +8067,21 @@
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
    'PYMODULE'),
-  ('heapq',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
-   'PYMODULE'),
-  ('enum',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
-   'PYMODULE'),
-  ('stat',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
-   'PYMODULE'),
-  ('weakref',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
-   'PYMODULE'),
-  ('posixpath',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
-   'PYMODULE'),
-  ('ntpath',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
-   'PYMODULE'),
-  ('abc',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
-   'PYMODULE'),
-  ('_weakrefset',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
-   'PYMODULE'),
-  ('_collections_abc',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
-   'PYMODULE'),
-  ('io',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
-   'PYMODULE'),
-  ('keyword',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
-   'PYMODULE'),
-  ('warnings',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
-   'PYMODULE'),
-  ('sre_compile',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
-   'PYMODULE'),
-  ('copyreg',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copyreg.py',
-   'PYMODULE'),
   ('sre_constants',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_constants.py',
-   'PYMODULE'),
-  ('functools',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
-   'PYMODULE'),
-  ('sre_parse',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
-   'PYMODULE'),
-  ('linecache',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
-   'PYMODULE'),
-  ('reprlib',
-   'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
    'PYMODULE'),
   ('types',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\types.py',
    'PYMODULE'),
-  ('operator',
+  ('ntpath',
    'C:\\Users\\Minh '
-   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
+   'PYMODULE'),
+  ('_collections_abc',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
    'PYMODULE'),
   ('encodings.zlib_codec',
    'C:\\Users\\Minh '
@@ -8623,6 +8570,62 @@
   ('encodings',
    'C:\\Users\\Minh '
    'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\__init__.py',
+   'PYMODULE'),
+  ('functools',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
+   'PYMODULE'),
+  ('locale',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
+   'PYMODULE'),
+  ('copyreg',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copyreg.py',
+   'PYMODULE'),
+  ('sre_compile',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
+   'PYMODULE'),
+  ('enum',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
+   'PYMODULE'),
+  ('warnings',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
+   'PYMODULE'),
+  ('weakref',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
+   'PYMODULE'),
+  ('io',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
+   'PYMODULE'),
+  ('posixpath',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
+   'PYMODULE'),
+  ('stat',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
+   'PYMODULE'),
+  ('traceback',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
+   'PYMODULE'),
+  ('linecache',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
+   'PYMODULE'),
+  ('heapq',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
+   'PYMODULE'),
+  ('keyword',
+   'C:\\Users\\Minh '
+   'Tung\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
    'PYMODULE'),
   ('os',
    'C:\\Users\\Minh '
