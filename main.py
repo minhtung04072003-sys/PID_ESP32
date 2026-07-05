@@ -5,7 +5,7 @@ import serial
 import serial.tools.list_ports
 from PyQt5.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout, 
                              QHBoxLayout, QLabel, QLineEdit, QPushButton, QComboBox, 
-                             QGroupBox, QFrame, QGridLayout, QFileDialog)
+                             QGroupBox, QFrame, QGridLayout, QFileDialog, QMessageBox)
 from PyQt5.QtCore import QTimer, Qt
 from PyQt5.QtGui import QFont
 import pyqtgraph as pg
@@ -170,16 +170,16 @@ class PIDTuner(QMainWindow):
         param_grid = QGridLayout(param_box)
         param_grid.setSpacing(10)
         
-        self.txt_target = QLineEdit("1000")
+        self.txt_target = QLineEdit("16.7")
         self.txt_kp = QLineEdit("0.15")
         self.txt_ki = QLineEdit("0.45")
         self.txt_kd = QLineEdit("0.005")
         
-        preset_label = QLabel("Chọn nhanh cấp tốc độ (RPM):")
+        preset_label = QLabel("Chọn nhanh cấp tốc độ (vòng/giây):")
         
         preset_layout = QGridLayout()
         preset_layout.setSpacing(5)
-        speeds = ["500", "1000", "1500", "2000", "2500", "3000"]
+        speeds = ["5", "10", "15", "20", "25", "30"]
         self.preset_buttons = []
         
         for i, speed in enumerate(speeds):
@@ -203,7 +203,7 @@ class PIDTuner(QMainWindow):
         self.btn_save_graph.clicked.connect(self.quick_save_image)
         self.btn_save_graph.setStyleSheet("background-color: #0284C7; color: white; font-weight: bold;")
 
-        param_grid.addWidget(QLabel("Tốc độ đặt (RPM):"), 0, 0)
+        param_grid.addWidget(QLabel("Tốc độ đặt (vòng/giây):"), 0, 0)
         param_grid.addWidget(self.txt_target, 0, 1)
         
         param_grid.addWidget(preset_label, 1, 0, 1, 2)
@@ -243,12 +243,14 @@ class PIDTuner(QMainWindow):
         dash_layout.setContentsMargins(0, 0, 0, 0)
         dash_layout.setSpacing(15)
         
-        self.lbl_num_target = self.create_card_display("MỤC TIÊU (RPM)", "#2563EB")  
-        self.lbl_num_current = self.create_card_display("PHẢN HỒI (RPM)", "#DC2626") 
+        self.lbl_num_target = self.create_card_display("MỤC TIÊU (VÒNG/GIÂY)", "#2563EB")  
+        self.lbl_num_current = self.create_card_display("PHẢN HỒI (VÒNG/GIÂY)", "#DC2626") 
+        self.lbl_num_rpm = self.create_card_display("VÒNG/PHÚT", "#0F766E")
         self.lbl_num_pwm = self.create_card_display("ĐẦU RA (PWM)", "#059669")     
         
         dash_layout.addWidget(self.lbl_num_target)
         dash_layout.addWidget(self.lbl_num_current)
+        dash_layout.addWidget(self.lbl_num_rpm)
         dash_layout.addWidget(self.lbl_num_pwm)
         right_layout.addWidget(dash_widget, 0)
         
@@ -258,14 +260,14 @@ class PIDTuner(QMainWindow):
         self.graphWidget.showGrid(x=True, y=True, alpha=0.4)
         
         styles = {'color': '#475569', 'font-size': '10pt', 'font-family': 'Segoe UI'}
-        self.graphWidget.setLabel('left', 'Tốc độ (Vòng / Phút)', **styles)
+        self.graphWidget.setLabel('left', 'Tốc độ (Vòng / Giây)', **styles)
         self.graphWidget.setLabel('bottom', 'Thời gian (Mẫu)', **styles)
         self.graphWidget.getAxis('left').setPen(pg.mkPen('#94A3B8'))
         self.graphWidget.getAxis('bottom').setPen(pg.mkPen('#94A3B8'))
         
         # KHÓA CỨNG TRỤC TỌA ĐỘ
         self.graphWidget.setXRange(0, self.max_points, padding=0)
-        self.graphWidget.setYRange(0, 4200, padding=0) 
+        self.graphWidget.setYRange(0, 120, padding=0) 
         self.graphWidget.setMouseEnabled(x=True, y=True) 
         
         self.legend = self.graphWidget.addLegend(offset=(-20, 20), labelTextColor='#334155')
@@ -355,7 +357,14 @@ class PIDTuner(QMainWindow):
                 self.btn_stop.setEnabled(True)
                 self.timer.start(10)
             except Exception as e:
-                print(f"Lỗi kết nối: {e}")
+                self.ser = None
+                self.btn_connect.setText("Kết Nối")
+                self.btn_connect.setStyleSheet("")
+                self.cb_port.setEnabled(True)
+                self.cb_baud.setEnabled(True)
+                self.btn_send.setEnabled(False)
+                self.btn_stop.setEnabled(False)
+                QMessageBox.critical(self, "Lỗi kết nối", f"Không thể mở cổng {port} ở baudrate {baud}.\n\nChi tiết: {e}")
         else:
             self.timer.stop()
             if self.ser and self.ser.is_open:
@@ -371,11 +380,12 @@ class PIDTuner(QMainWindow):
     def send_parameters(self):
         if self.ser and self.ser.is_open:
             try:
-                target = self.txt_target.text()
+                target_rps = float(self.txt_target.text())
+                target_rpm = target_rps * 60.0
                 kp = self.txt_kp.text()
                 ki = self.txt_ki.text()
                 kd = self.txt_kd.text()
-                cmd = f"SET,{target},{kp},{ki},{kd}\n"
+                cmd = f"SET,{target_rpm},{kp},{ki},{kd}\n"
                 self.ser.write(cmd.encode('utf-8'))
             except Exception as e:
                 print(f"Lỗi gửi dữ liệu: {e}")
@@ -406,18 +416,33 @@ class PIDTuner(QMainWindow):
             try:
                 while self.ser.in_waiting > 0:
                     line = self.ser.readline().decode('utf-8', errors='ignore').strip()
-                    if "Target_RPM:" in line and "Current_RPM:" in line:
+                    if ("Target_RPM:" in line and "Current_RPM:" in line) or ("Target_RPS:" in line and "Current_RPS:" in line):
                         parts = line.split(',')
-                        target_val = float(parts[0].split(':')[1])
-                        current_val = float(parts[1].split(':')[1])
-                        pwm_val = float(parts[2].split(':')[1])
+                        if len(parts) >= 3:
+                            target_val = float(parts[0].split(':')[1])
+                            current_val = float(parts[1].split(':')[1])
+                            pwm_val = float(parts[2].split(':')[1])
+                        else:
+                            return
+
+                        if "Target_RPS:" in line and "Current_RPS:" in line:
+                            target_rps = target_val
+                            current_rps = current_val
+                            target_rpm = target_rps * 60.0
+                            current_rpm = current_rps * 60.0
+                        else:
+                            target_rps = target_val / 60.0
+                            current_rps = current_val / 60.0
+                            target_rpm = target_val
+                            current_rpm = current_val
                         
-                        self.lbl_num_target.lbl_val.setText(f"{target_val:.1f}")
-                        self.lbl_num_current.lbl_val.setText(f"{current_val:.1f}")
+                        self.lbl_num_target.lbl_val.setText(f"{target_rps:.2f}")
+                        self.lbl_num_current.lbl_val.setText(f"{current_rps:.2f}")
+                        self.lbl_num_rpm.lbl_val.setText(f"{current_rpm:.1f}")
                         self.lbl_num_pwm.lbl_val.setText(f"{int(pwm_val)}")
                         
-                        self.data_target.append(target_val)
-                        self.data_current.append(current_val)
+                        self.data_target.append(target_rps)
+                        self.data_current.append(current_rps)
                         
                         if len(self.data_target) > self.max_points:
                             self.data_target.pop(0)
